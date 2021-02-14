@@ -1,0 +1,1 @@
+Consensus is a problem where multiple processes need to agree on a single value.
